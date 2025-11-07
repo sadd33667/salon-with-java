@@ -1,0 +1,8 @@
+sar,8746,gold
+sara,05989,silver
+sara,20,silver
+sara,0594478319,gold
+sara,873,silver
+renab,122,silver
+sara,1353567,gold
+tala,9608,platinum
